@@ -51,7 +51,7 @@
     d.innerHTML =
       '<p>Uso cookies para medir as visitas e entender o que ajuda mais quem entra no site. ' +
       'Você pode aceitar ou recusar: o site funciona igual nos dois casos. ' +
-      '<a href="privacidade.html">Saiba mais</a>.</p>' +
+      '<a href="/privacidade.html">Saiba mais</a>.</p>' +
       '<div class="b"><button class="y" type="button">Aceitar</button>' +
       '<button class="n" type="button">Recusar</button></div>';
     document.body.appendChild(d);
@@ -70,4 +70,31 @@
     else if (c !== 'denied') banner();
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();
+
+/* ORIGEM DO CONTATO: repassa ao formulário de agendamento de onde a visita veio
+   (parâmetros utm do link de entrada) e em qual página do site a pessoa estava.
+   Não usa cookie: guarda só nesta aba, enquanto ela estiver aberta. */
+(function () {
+  var KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'];
+  var origem = {};
+  var atual = new URLSearchParams(location.search);
+  KEYS.forEach(function (k) { if (atual.get(k)) origem[k] = atual.get(k); });
+  try {
+    if (origem.utm_source) sessionStorage.setItem('origem', JSON.stringify(origem));
+    else origem = JSON.parse(sessionStorage.getItem('origem') || '{}');
+  } catch (e) {}
+  if (!origem.utm_source) origem = { utm_source: 'site', utm_medium: 'direto' };
+  var pagina = location.pathname.split('/').filter(Boolean)[0] || 'home';
+
+  function marcar() {
+    var links = document.querySelectorAll('a[href^="https://tally.so/r/D4boAE"]');
+    Array.prototype.forEach.call(links, function (a) {
+      var u = new URL(a.href);
+      KEYS.forEach(function (k) { if (origem[k]) u.searchParams.set(k, origem[k]); });
+      u.searchParams.set('pagina', pagina);
+      a.href = u.toString();
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', marcar); else marcar();
 })();
