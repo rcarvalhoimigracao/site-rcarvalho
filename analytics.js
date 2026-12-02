@@ -26,9 +26,9 @@
 
   // Pixel da Meta: também só depois do "Aceitar". Mede visitas e, nas páginas
   // /obrigado/, o formulário enviado e a consulta marcada (atributo data-fb do body).
-  var FB_ID = '2201362303683659';
+  var FB_ID = '1777215333382021'; // "Pixel Site rcarvalhoimigracao.com" (o Pixel Principal antigo foi restringido pela Meta; não usar)
   function loadFB() {
-    if (window.fbq) return;
+    if (!FB_ID || window.fbq) return;
     !function (f, b, e, v, n, t, s) {
       if (f.fbq) return; n = f.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments); };
       if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0'; n.queue = [];
