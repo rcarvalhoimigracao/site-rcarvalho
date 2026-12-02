@@ -1,3 +1,9 @@
+/* Páginas /obrigado/: remove da barra de endereço qualquer dado que venha na URL
+   (por exemplo, dados do agendamento), antes de GA e pixel lerem o endereço. */
+if (location.pathname.indexOf('/obrigado/') === 0 && (location.search || location.hash)) {
+  try { history.replaceState(null, '', location.pathname); } catch (e) {}
+}
+
 /* Medição de visitas (Google Analytics 4) com consentimento.
    Nada do Google é carregado antes de a pessoa clicar em "Aceitar". */
 (function () {
