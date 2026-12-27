@@ -158,6 +158,10 @@ footer a{color:var(--gold)}
 .more a small{display:block;font-weight:400;color:var(--muted);font-size:14px;margin-top:2px}
 .more a:hover{background:var(--cream-2)}
 @media (min-width:700px){.more{grid-template-columns:1fr 1fr}}
+nav.menu a{white-space:nowrap}
+.guia-mob{margin-left:auto;font-size:13px;line-height:1.2;text-align:right;color:var(--gold);font-weight:600;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+@media (min-width:860px){.guia-mob{display:none}}
+@media (min-width:860px) and (max-width:1100px){nav.menu{gap:16px;font-size:14px}}
 </style>
 </head>
 <body>
@@ -167,9 +171,11 @@ footer a{color:var(--gold)}
     <nav class="menu" aria-label="Principal">
       <a href="/#quem-sou">Quem sou</a>
       <a href="/#caminhos">Vistos</a>
+      <a href="/guia/" data-track="menu-guia">Guia do Imigrante</a>
       <a href="/#perguntas">Perguntas</a>
       <a href="/#newsletter">Newsletter</a>
     </nav>
+    <a class="guia-mob" href="/guia/" data-track="menu-guia">Guia do <br>Imigrante</a>
     <a class="btn sm" href="https://tally.so/r/D4boAE" target="_blank" rel="noopener" data-track="cta-header-o1">Conversar<span class="dsk"> sobre meu caso</span></a>
   </div>
 </header>
