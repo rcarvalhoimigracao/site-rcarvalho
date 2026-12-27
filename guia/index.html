@@ -35,16 +35,28 @@ header{background:var(--navy);color:var(--cream)}
 .hd>a:last-child{font-size:15px;padding:10px 0}
 .btn{display:inline-block;font-weight:600;text-decoration:none;padding:14px 26px;border-radius:999px;font-size:16px;border:2px solid var(--gold);background:var(--gold);color:var(--navy);text-align:center}
 .btn.ghost{background:none;color:var(--cream);border-color:rgba(246,240,226,.5)}
-.btn.breve{cursor:default}
 .hero{background:var(--navy);color:var(--cream);padding:44px 0 64px;overflow:hidden}
 .hero-grid{display:grid;gap:48px;align-items:center}
-.hero h1{font-size:clamp(48px,8vw,88px);margin-bottom:20px}
+.hero h1{font-size:clamp(44px,7vw,80px);margin-bottom:20px}
 .hero h1 span{color:var(--gold)}
 .hero .it{font-size:clamp(20px,2.6vw,25px);color:#E7DFCC;max-width:30em;margin-bottom:28px;line-height:1.45}
 .preco{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin-bottom:22px}
 .preco s{opacity:.75;font-size:18px}
 .preco b{font-family:"Barlow Condensed",sans-serif;font-size:46px;line-height:1;color:var(--gold)}
 .ctas{display:flex;flex-wrap:wrap;gap:12px}
+.nota{font-size:15px;color:#C9CEDB;margin-top:16px;max-width:34em}
+.prova{background:var(--navy-2);color:var(--cream)}
+.prova dl{display:grid;gap:18px;padding:28px 0}
+.prova dt{font:700 38px/1 "Barlow Condensed",sans-serif;color:var(--gold)}
+.prova dd{font-size:16px}
+.leva{display:grid;gap:28px}
+.leva ul{list-style:none}
+.leva li{padding:16px 0;border-top:1px solid #D5C9AB;font-size:18px}
+.leva b{color:var(--navy)}
+.porque{font-size:18px;color:var(--muted);margin-bottom:22px}
+.sete{border:2px solid var(--gold);border-radius:12px;padding:18px 20px;margin-bottom:24px}
+.sete h3{font-size:24px;color:var(--navy);margin-bottom:4px}
+.sete p{font-size:16px}
 /* o guia no celular: a tela real da área de leitura */
 .fone{width:min(300px,100%);margin:0 auto;background:var(--cream);color:var(--ink);border:9px solid #060F22;border-radius:38px;box-shadow:0 0 0 2px #2A3E66,0 26px 60px rgba(0,0,0,.45);overflow:hidden;height:540px;position:relative}
 .fone .barra{background:var(--navy);color:var(--cream);font:700 15px "Barlow Condensed",sans-serif;text-transform:uppercase;padding:15px 18px 12px}
@@ -102,8 +114,8 @@ details p{padding:0 20px 18px;color:#333;font-size:16px}
 footer{background:#06112A;color:#BFC6D6;padding:34px 0;font-size:14px}
 footer p{max-width:60em;margin-bottom:10px}
 footer a{color:var(--gold)}
-@media (min-width:760px){.caps,.extras dl,.dois{grid-template-columns:1fr 1fr}.caixa{padding:44px}}
-@media (min-width:860px){.hero{padding:72px 0 84px}.hero-grid{grid-template-columns:1.25fr .75fr}.avo-grid{grid-template-columns:360px 1fr;gap:64px}.como ol{grid-template-columns:repeat(3,1fr)}section{padding:88px 0}}
+@media (min-width:760px){.prova dl{grid-template-columns:repeat(3,1fr);gap:32px}.caps,.extras dl,.dois{grid-template-columns:1fr 1fr}.caixa{padding:44px}}
+@media (min-width:860px){.leva{grid-template-columns:1fr 1.2fr;gap:64px}.hero{padding:72px 0 84px}.hero-grid{grid-template-columns:1.25fr .75fr}.avo-grid{grid-template-columns:360px 1fr;gap:64px}.como ol{grid-template-columns:repeat(3,1fr)}section{padding:88px 0}}
 </style>
 </head>
 <body>
@@ -111,14 +123,32 @@ footer a{color:var(--gold)}
 <main>
 <div class="hero"><div class="wrap hero-grid">
 <div>
-<h1>Antes do visto, vem o <span>planejamento</span></h1>
-<p class="it">O Guia do Imigrante mostra o que organizar, o que perguntar e em que ordem, da conversa em família aos primeiros anos nos Estados Unidos.</p>
-<div class="ctas"><span class="btn breve">Em breve</span><a class="btn ghost" href="#trecho" data-track="guia-ler-trecho">Ler um trecho</a></div>
+<h1>Já pesquisou bastante e ficou <span>mais confuso?</span></h1>
+<p class="it">O Guia do Imigrante coloca a sua mudança em ordem: o que decidir, o que perguntar e o que fazer primeiro, da conversa em família aos primeiros anos nos Estados Unidos.</p>
+<div class="ctas"><a class="btn" href="https://tally.so/r/Yj0JMd" target="_blank" rel="noopener" data-track="guia-aviso-topo">Quero ser avisado</a><a class="btn ghost" href="#trecho" data-track="guia-ler-trecho">Ler um trecho</a></div>
+<p class="nota">Lançamento em breve. O aviso chega pela minha newsletter gratuita, 1 e-mail por semana. Cancele quando quiser.</p>
 </div>
 <div class="fone" role="img" aria-label="A lista de capítulos do guia na tela de um celular">
 <div aria-hidden="true"><div class="barra">Guia do Imigrante</div><div class="txt"><h3>Olá, Maria</h3><p class="it">Um passo de cada vez. O seu lugar fica guardado.</p><p class="com">Começar: Antes de começar</p><ul><li><i></i><b>Antes de começar</b><small>5 min</small></li><li><i>1</i><b>A decisão de imigrar</b><small>10 min</small></li><li><i>2</i><b>Planejamento financeiro inicial</b><small>18 min</small></li><li><i>3</i><b>Entendendo os vistos</b></li><li><i>4</i><b>Como escolher o escritório</b></li><li><i>5</i><b>Como ajudar no seu caso</b></li></ul></div></div>
 </div>
 </div></div>
+
+<div class="prova"><div class="wrap"><dl>
+<div><dt>8 anos</dt><dd>trabalhando com imigração</dd></div>
+<div><dt>17 mil+</dt><dd>atendimentos com a minha participação</dd></div>
+<div><dt>12 capítulos</dt><dd>com fontes e data da consulta</dd></div>
+</dl></div></div>
+
+<section><div class="wrap leva">
+<div><h2>Do sonho solto a um plano no papel</h2>
+<p class="lead">Com o guia, você vai poder:</p></div>
+<ul>
+<li><b>Calcular</b> quanto dinheiro a sua família precisa juntar, e em quais etapas.</li>
+<li><b>Entender</b> os caminhos de visto que existem, antes de conversar com um advogado.</li>
+<li><b>Fazer as 12 perguntas</b> certas a um escritório e reconhecer sinais de golpe.</li>
+<li><b>Organizar</b> documentos, bens, empresa e impostos antes de sair do Brasil.</li>
+<li><b>Chegar sabendo</b> por onde começar: banco, crédito, casa, carro, escola e saúde.</li>
+</ul></div></section>
 
 <section class="avo"><div class="wrap avo-grid">
 <img src="/assets/raphael-alt.jpg" alt="Raphael Carvalho" width="755" height="1040" loading="lazy">
@@ -185,19 +215,24 @@ footer a{color:var(--gold)}
 
 <section class="compra" id="comprar"><div class="wrap"><div class="caixa">
 <h2>Guia do Imigrante</h2>
+<p class="porque">Toda a jornada em um só lugar, na ordem certa, escrita por quem trabalha com isso e já fez essa mudança com a própria família.</p>
 <p class="preco"><s>US$ 69,99</s><b>US$ 49,99</b><span>com desconto</span></p>
 <ul>
-<li>12 capítulos on-line, em português.</li>
-<li>Planilha de orçamento e extras para baixar.</li>
-<li><b>Nos primeiros 7 dias,</b> ficam abertos a abertura e os capítulos 1 e 2. O restante abre sozinho depois.</li>
+<li>12 capítulos on-line, em português, com as fontes e a data da consulta.</li>
+<li>Planilha de orçamento para calcular a sua reserva.</li>
+<li>Checklist mestre, comparação de escritórios, lista de documentos e glossário para baixar.</li>
 <li>Acesso individual: só para quem comprou.</li>
 </ul>
-<span class="btn breve">Em breve</span>
+<div class="sete"><h3>7 dias para conhecer</h3><p>Comece pela abertura e pelos capítulos 1 e 2. Não gostou? Escreva dentro dos 7 dias e o valor é devolvido. Depois desse prazo, o restante do guia abre sozinho e não há reembolso, salvo quando a lei exigir.</p></div>
+<a class="btn" href="https://tally.so/r/Yj0JMd" target="_blank" rel="noopener" data-track="guia-aviso-preco">Quero ser avisado</a>
+<p class="fino">Ainda não está à venda. O aviso da abertura chega pela newsletter gratuita.</p>
 <p class="fino">Leia antes de comprar: <a href="/guia/termos/">termos de compra e aviso de privacidade</a>. Venda por Saar Consulting and Travel LLC.</p>
 </div></div></section>
 
 <section><div class="wrap">
 <h2>Perguntas</h2>
+<details><summary>Já existe muita informação de graça. Por que pagar?</summary><p>Existe, e parte dela é muito boa. O difícil é saber o que está atualizado, o que vale para a sua família e o que vem primeiro. O guia reúne a jornada em um só lugar, em ordem, com as fontes para você conferir e as ferramentas para montar o seu plano.</p></details>
+<details><summary>Quem escreveu o guia?</summary><p>Raphael Carvalho. Trabalho com imigração há 8 anos e participei de mais de 17 mil atendimentos. Também sou imigrante: vim com a minha esposa e os nossos dois filhos. Não sou advogado.</p></details>
 <details><summary>O guia é um PDF?</summary><p>Não. A leitura é on-line, com o seu acesso. Só a planilha e os extras podem ser baixados.</p></details>
 <details><summary>Por que o guia não abre inteiro no primeiro dia?</summary><p>Os primeiros 7 dias são o prazo para você conhecer o guia e desistir, se quiser. Nesse período ficam abertos a abertura e os capítulos 1 e 2. Depois, o restante abre sozinho.</p></details>
 <details><summary>E se eu desistir?</summary><p>Escreva para contato@rcarvalhoimigracao.com nos primeiros 7 dias, contados da liberação do acesso. O valor é devolvido e o acesso, encerrado. Depois desse prazo não há reembolso, salvo quando a lei exigir.</p></details>
