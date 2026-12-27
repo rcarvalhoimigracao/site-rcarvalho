@@ -119,6 +119,14 @@ details[open] summary::after{content:"–"}
 .src{font-size:13px;color:var(--muted)}
 .src a{color:var(--navy)}
 
+/* guia */
+.guia-sec{padding:48px 0 0}
+.guia-box{background:#fff;border:1px solid var(--cream-2);border-top:5px solid var(--gold);border-radius:12px;padding:26px 24px;display:grid;gap:18px;justify-items:start;align-items:center}
+.guia-box h2{font-size:clamp(30px,4.5vw,40px);margin-bottom:8px}
+.guia-box p{max-width:40em}
+.guia-tag{color:var(--gold-d);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:13px;margin-bottom:8px}
+@media (min-width:860px){.guia-box{grid-template-columns:1fr auto;padding:30px 32px}}
+
 /* newsletter */
 .news{background:var(--cream-2)}
 .news-box{background:#fff;border-radius:16px;padding:32px 24px;display:grid;gap:18px;align-items:center}
@@ -169,6 +177,7 @@ a.vcard .go{margin-top:14px;font-weight:600;color:var(--navy)}
     <nav class="menu" aria-label="Principal">
       <a href="#quem-sou">Quem sou</a>
       <a href="#caminhos">Vistos</a>
+      <a href="#guia">Guia</a>
       <a href="#perguntas">Perguntas</a>
       <a href="#newsletter">Newsletter</a>
     </nav>
@@ -300,6 +309,19 @@ a.vcard .go{margin-top:14px;font-weight:600;color:var(--navy)}
   </div>
 </section>
 
+<section class="guia-sec" id="guia">
+  <div class="wrap">
+    <div class="guia-box">
+      <div>
+        <p class="guia-tag">Lançamento em breve</p>
+        <h2>Guia do Imigrante</h2>
+        <p>Antes do visto, vem o planejamento. Um guia on-line em português para organizar a mudança, da conversa em família aos primeiros anos nos Estados Unidos.</p>
+      </div>
+      <a class="btn ghost-d" href="/guia/" data-track="home-guia">Conheça o guia</a>
+    </div>
+  </div>
+</section>
+
 <section id="perguntas">
   <div class="wrap">
     <h2>Perguntas que todo mundo faz</h2>
@@ -390,7 +412,7 @@ a.vcard .go{margin-top:14px;font-weight:600;color:var(--navy)}
   <div class="wrap">
     <p><strong>© 2026 Raphael Carvalho — Immigration Expert.</strong></p>
     <p>Conteúdo informativo, que não substitui aconselhamento jurídico individual. Não há garantia de aprovação, prazo ou resultado. Leis e regras de imigração mudam; confirme sempre em fonte oficial.</p>
-    <p><a href="privacidade.html">Política de Privacidade</a> · <a href="#" id="ck-prefs">Preferências de cookies</a> · <a href="mailto:contato@rcarvalhoimigracao.com">contato@rcarvalhoimigracao.com</a></p>
+    <p><a href="/guia/">Guia do Imigrante</a> · <a href="privacidade.html">Política de Privacidade</a> · <a href="#" id="ck-prefs">Preferências de cookies</a> · <a href="mailto:contato@rcarvalhoimigracao.com">contato@rcarvalhoimigracao.com</a></p>
   </div>
 </footer>
 
